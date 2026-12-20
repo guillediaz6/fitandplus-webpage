@@ -25,7 +25,7 @@ if (document.readyState === 'loading') {
 function initNavbar() {
   const header = document.querySelector('header');
   const navLinks = document.querySelectorAll('nav a[data-path], .mobile-nav-links a[data-path]');
-  const sections = document.querySelectorAll('section[id]');
+  const sections = document.querySelectorAll('section[id], #app-oficial');
   if (!header && !navLinks.length) return;
 
   let ticking = false;
@@ -43,7 +43,7 @@ function initNavbar() {
     const scrollPosition = window.scrollY + 200;
 
     sections.forEach(section => {
-      const sectionTop = section.offsetTop;
+      const sectionTop = section.getBoundingClientRect().top + window.scrollY;
       const sectionHeight = section.offsetHeight;
       if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
         current = section.getAttribute('id');

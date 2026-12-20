@@ -140,25 +140,41 @@
   <div class="absolute inset-x-0 bottom-0 h-48 md:h-72 lg:h-96 bg-gradient-to-t from-[#050505] via-[#050505]/85 to-transparent pointer-events-none z-10"></div>
 </div>
 
-<!-- Monumental Typography & Dual CTA Group (Solo Título, Subtítulo y Botones) -->
-<div class="relative z-20 max-w-[1600px] w-full mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop my-auto py-20 md:py-28">
-  <div class="max-w-5xl space-y-8">
-    <h1 class="font-['Barlow_Condensed'] italic font-black text-6xl sm:text-7xl md:text-8xl lg:text-9xl xl:text-[9.5rem] 2xl:text-[10.5rem] uppercase tracking-tight leading-[0.84] m-0 text-white drop-shadow-[0_12px_45px_rgba(0,0,0,0.95)]">
+<!-- Monumental Typography & Dual CTA Group (Solo Título, Subtítulo, Descarga App y Botones) -->
+<div class="relative z-20 max-w-[1600px] w-full mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop my-auto py-10 sm:py-16 md:py-24">
+  <div class="max-w-5xl space-y-5 sm:space-y-7 md:space-y-8">
+    <h1 class="font-['Barlow_Condensed'] italic font-black text-5xl sm:text-7xl md:text-8xl lg:text-9xl xl:text-[9.5rem] 2xl:text-[10.5rem] uppercase tracking-tight leading-[0.86] m-0 text-white drop-shadow-[0_12px_45px_rgba(0,0,0,0.95)]">
       ENTRENA SIN LÍMITES.<br>
       <span class="text-[#E50914] drop-shadow-[0_0_55px_rgba(229,9,20,0.7)] not-italic">CREA TU MEJOR VERSIÓN.</span>
     </h1>
-    <p class="font-body-lg text-lg md:text-2xl text-secondary max-w-2xl leading-relaxed pt-2 drop-shadow-[0_4px_15px_rgba(0,0,0,0.95)]">
+    <p class="font-body-lg text-base sm:text-lg md:text-2xl text-secondary max-w-2xl leading-relaxed pt-1 drop-shadow-[0_4px_15px_rgba(0,0,0,0.95)]">
       Tu centro de entrenamiento en grupos reducidos en Tamaraceite, Las Palmas de Gran Canaria. Entrena con la mejor motivación, atención personalizada y ambiente familiar.
     </p>
+
+    <!-- Destacado Descarga App Oficial (Sin card de fondo, visible al instante en móvil y PC) -->
+    <div class="pt-1 space-y-3">
+      <p class="font-technical-mono text-xs sm:text-sm uppercase tracking-widest text-[#CCFF00] font-bold drop-shadow-[0_2px_10px_rgba(0,0,0,0.95)] m-0">
+        DESCARGA LA APP OFICIAL Y RESERVA TU CLASE
+      </p>
+      <div class="flex flex-wrap items-center gap-3 sm:gap-4">
+        <a href="https://apps.apple.com/es/app/id6830813797" target="_blank" rel="noopener noreferrer" aria-label="Descargar en el App Store (iPhone)" class="inline-block transition-all duration-300 hover:scale-105 hover:drop-shadow-[0_0_18px_rgba(255,255,255,0.35)] active:scale-95">
+          <img src="assets/images/badge-appstore.svg" alt="Descárgalo en el App Store" width="150" height="50" class="h-11 sm:h-12 md:h-14 w-auto block">
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=es.fitandplus.app" target="_blank" rel="noopener noreferrer" aria-label="Disponible en Google Play (Android)" class="inline-block transition-all duration-300 hover:scale-105 hover:drop-shadow-[0_0_18px_rgba(204,255,0,0.35)] active:scale-95">
+          <img src="assets/images/badge-googleplay.webp" alt="Disponible en Google Play" width="168" height="50" class="h-11 sm:h-12 md:h-14 w-auto block">
+        </a>
+      </div>
+    </div>
+
     <!-- CTA Action Buttons -->
-    <div class="pt-6 flex flex-wrap items-center gap-5">
-      <a class="inline-flex items-center justify-center gap-3 font-label-caps text-base md:text-lg uppercase bg-[#E50914] hover:bg-[#FF1820] text-on-surface px-10 py-5 transition-all duration-300 shadow-[0_0_35px_rgba(229,9,20,0.55)] hover:shadow-[0_0_50px_rgba(255,24,32,0.8)] hover:-translate-y-1 group" data-path="tarifas" href="#tarifas">
+    <div class="pt-2 flex flex-wrap items-center gap-3 sm:gap-5">
+      <a class="inline-flex items-center justify-center gap-2 sm:gap-3 font-label-caps text-sm sm:text-base md:text-lg uppercase bg-[#E50914] hover:bg-[#FF1820] text-on-surface px-7 py-3.5 sm:px-10 sm:py-5 transition-all duration-300 shadow-[0_0_35px_rgba(229,9,20,0.55)] hover:shadow-[0_0_50px_rgba(255,24,32,0.8)] hover:-translate-y-1 group" data-path="tarifas" href="#tarifas">
         <span>[ TARIFAS ]</span>
-        <span class="material-symbols-outlined text-[20px] transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1">arrow_outward</span>
+        <span class="material-symbols-outlined text-[18px] sm:text-[20px] transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1">arrow_outward</span>
       </a>
-      <a class="inline-flex items-center justify-center gap-2 font-label-caps text-base md:text-lg uppercase bg-[#111418]/80 hover:bg-white/15 text-on-surface px-10 py-5 backdrop-blur-md transition-all duration-300 border border-white/20 hover:border-white/50" href="contacto.html">
+      <a class="inline-flex items-center justify-center gap-2 font-label-caps text-sm sm:text-base md:text-lg uppercase bg-[#111418]/80 hover:bg-white/15 text-on-surface px-7 py-3.5 sm:px-10 sm:py-5 backdrop-blur-md transition-all duration-300 border border-white/20 hover:border-white/50" href="contacto.html">
         <span>[ CONTACTO ]</span>
-        <span class="material-symbols-outlined text-[20px]">support_agent</span>
+        <span class="material-symbols-outlined text-[18px] sm:text-[20px]">support_agent</span>
       </a>
     </div>
   </div>
@@ -631,12 +647,75 @@
 </div>
 
 <!-- ==========================================
-     BLOQUE 3: RESERVAS EN LA APP (Sutil, sin cards ni botones)
+     BLOQUE 3: APP OFICIAL FIT & PLUS (3 MÓVILES + EXPLICACIÓN + DESCARGA)
 =========================================== -->
-<div class="text-center pt-10 text-secondary font-technical-mono text-sm sm:text-base uppercase tracking-widest">
-  <p class="text-gray-400">
-    Reservas y gestión de clases a través de la app <span class="text-white font-bold">BookyWay</span>
-  </p>
+<div id="app-oficial" class="mt-20 lg:mt-28 pt-16 lg:pt-24 border-t border-white/15 relative">
+  
+  <!-- Encabezado Monumental App Oficial -->
+  <div class="text-center max-w-4xl mx-auto">
+    <h3 class="font-headline-xl text-4xl sm:text-6xl md:text-7xl lg:text-8xl uppercase text-white leading-[0.94] tracking-tight m-0 drop-shadow-[0_10px_35px_rgba(0,0,0,0.9)]">
+      RESERVA Y GESTIONA TUS CLASES<br>
+      <span class="text-[#CCFF00] drop-shadow-[0_0_35px_rgba(204,255,0,0.45)]">DESDE NUESTRA PROPIA APP</span>
+    </h3>
+  </div>
+
+  <!-- Composición Visual de 3 Smartphones con Carcasa Real (1 central encima + 2 laterales detrás) -->
+  <div class="relative max-w-5xl mx-auto my-12 sm:my-16 lg:my-20 py-4 sm:py-8">
+    <!-- Halo de luz ambiental detrás de los móviles -->
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(229,9,20,0.28)_0%,rgba(204,255,0,0.10)_38%,transparent_70%)] pointer-events-none"></div>
+
+    <div class="relative flex items-center justify-center">
+      
+      <!-- Móvil Izquierdo (Detrás - Calendario de Clases) -->
+      <div class="relative shrink-0 w-[38%] sm:w-[33%] md:w-[31%] lg:w-[275px] -mr-[13%] sm:-mr-[8%] lg:-mr-12 z-10 aspect-[705/1425] transform -rotate-6 translate-y-4 sm:translate-y-6 scale-95 opacity-90 hover:opacity-100 hover:z-30 hover:scale-100 hover:-rotate-2 transition-all duration-500 select-none filter drop-shadow-[0_20px_45px_rgba(0,0,0,0.92)]">
+        <div class="absolute top-[2.4%] bottom-[2.8%] left-[5.6%] right-[5.8%] overflow-hidden rounded-[18px] sm:rounded-[28px] md:rounded-[34px] bg-white z-0">
+          <img src="assets/images/app-clases.webp" alt="App FIT & PLUS - Horarios y plazas de clases en directo" width="1048" height="2287" loading="lazy" decoding="async" class="w-full h-full object-cover object-top block">
+        </div>
+        <img src="assets/images/marcomovil-app.webp" alt="Carcasa Smartphone Izquierda" width="705" height="1425" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-fill pointer-events-none z-10">
+      </div>
+
+      <!-- Móvil Central (En primer plano y más grande - Inicio, Avisos y Tu Plan) -->
+      <div class="relative shrink-0 w-[48%] sm:w-[42%] md:w-[39%] lg:w-[340px] z-20 aspect-[705/1425] transform hover:scale-[1.03] transition-all duration-500 select-none filter drop-shadow-[0_30px_70px_rgba(0,0,0,0.98)]">
+        <div class="absolute -inset-2 bg-[#E50914]/20 blur-2xl rounded-full pointer-events-none -z-10"></div>
+        <div class="absolute top-[2.4%] bottom-[2.8%] left-[5.6%] right-[5.8%] overflow-hidden rounded-[22px] sm:rounded-[34px] md:rounded-[40px] bg-white z-0">
+          <img src="assets/images/app-inicio.webp" alt="App FIT & PLUS - Panel de inicio, próxima clase confirmada y sesiones restantes" width="1064" height="2292" loading="lazy" decoding="async" class="w-full h-full object-cover object-top block">
+        </div>
+        <img src="assets/images/marcomovil-app.webp" alt="Carcasa Smartphone Central" width="705" height="1425" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-fill pointer-events-none z-10">
+      </div>
+
+      <!-- Móvil Derecho (Detrás - Reserva de Plaza en 1 toque) -->
+      <div class="relative shrink-0 w-[38%] sm:w-[33%] md:w-[31%] lg:w-[275px] -ml-[13%] sm:-ml-[8%] lg:-ml-12 z-10 aspect-[705/1425] transform rotate-6 translate-y-4 sm:translate-y-6 scale-95 opacity-90 hover:opacity-100 hover:z-30 hover:scale-100 hover:rotate-2 transition-all duration-500 select-none filter drop-shadow-[0_20px_45px_rgba(0,0,0,0.92)]">
+        <div class="absolute top-[2.4%] bottom-[2.8%] left-[5.6%] right-[5.8%] overflow-hidden rounded-[18px] sm:rounded-[28px] md:rounded-[34px] bg-white z-0">
+          <img src="assets/images/app-reserva.webp" alt="App FIT & PLUS - Reserva de plaza rápida con tu coach" width="1056" height="2292" loading="lazy" decoding="async" class="w-full h-full object-cover object-top block">
+        </div>
+        <img src="assets/images/marcomovil-app.webp" alt="Carcasa Smartphone Derecha" width="705" height="1425" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-fill pointer-events-none z-10">
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Texto Explicativo + Botones Oficiales de Descarga -->
+  <div class="max-w-4xl mx-auto text-center space-y-8">
+    <p class="font-body-lg text-gray-200 text-lg sm:text-xl md:text-2xl leading-relaxed">
+      Hemos desarrollado nuestra propia aplicación oficial de <strong class="text-white">FIT &amp; PLUS</strong> para que gestiones tus entrenamientos de forma rápida, intuitiva y sin complicaciones. Consulta horarios con plazas disponibles en directo, asegura tu sesión en segundos y lleva el control de tu tarifa o bono desde tu móvil.
+    </p>
+
+    <!-- Insignias Oficiales de Tiendas (App Store & Google Play) -->
+    <div class="pt-4 space-y-4">
+      <p class="font-technical-mono text-xs sm:text-sm uppercase tracking-widest text-[#CCFF00] font-bold">
+        DISPONIBLE GRATIS PARA IPHONE Y ANDROID · DESCARGA LA APP Y RESERVA
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
+        <a href="https://apps.apple.com/es/app/id6830813797" target="_blank" rel="noopener noreferrer" aria-label="Descargar App FIT & PLUS en App Store" class="inline-block transition-all duration-300 hover:scale-105 hover:drop-shadow-[0_0_25px_rgba(255,255,255,0.35)] active:scale-95">
+          <img src="assets/images/badge-appstore.svg" alt="Descárgalo en el App Store" width="180" height="60" loading="lazy" decoding="async" class="h-14 sm:h-16 w-auto block">
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=es.fitandplus.app" target="_blank" rel="noopener noreferrer" aria-label="Descargar App FIT & PLUS en Google Play" class="inline-block transition-all duration-300 hover:scale-105 hover:drop-shadow-[0_0_25px_rgba(204,255,0,0.35)] active:scale-95">
+          <img src="assets/images/badge-googleplay.webp" alt="Disponible en Google Play" width="202" height="60" loading="lazy" decoding="async" class="h-14 sm:h-16 w-auto block">
+        </a>
+      </div>
+    </div>
+  </div>
+
 </div>
 
 </div>
@@ -927,6 +1006,19 @@
             <span>@norbert_fitnessandplus</span>
           </a>
         </div>
+        <div class="pt-3 space-y-2">
+          <p class="font-technical-mono text-xs uppercase tracking-widest text-[#CCFF00] font-bold m-0">
+            DESCARGA LA APP OFICIAL:
+          </p>
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="https://apps.apple.com/es/app/id6830813797" target="_blank" rel="noopener noreferrer" aria-label="Descargar en el App Store" class="transition-transform duration-300 hover:scale-105">
+              <img src="assets/images/badge-appstore.svg" alt="Descárgalo en el App Store" width="120" height="40" loading="lazy" decoding="async" class="h-10 w-auto block">
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=es.fitandplus.app" target="_blank" rel="noopener noreferrer" aria-label="Disponible en Google Play" class="transition-transform duration-300 hover:scale-105">
+              <img src="assets/images/badge-googleplay.webp" alt="Disponible en Google Play" width="135" height="40" loading="lazy" decoding="async" class="h-10 w-auto block">
+            </a>
+          </div>
+        </div>
       </div>
 
       <!-- Navigation Links Column -->
@@ -936,6 +1028,7 @@
           <li><a class="text-gray-400 hover:text-[#CCFF00] transition-colors" href="index.html#inicio">INICIO</a></li>
           <li><a class="text-gray-400 hover:text-[#CCFF00] transition-colors" href="index.html#cronograma">PROGRAMA SEMANAL</a></li>
           <li><a class="text-gray-400 hover:text-[#CCFF00] transition-colors" href="index.html#tarifas">TARIFAS</a></li>
+          <li><a class="text-[#CCFF00] hover:text-white transition-colors font-bold" href="index.html#app-oficial">APP OFICIAL</a></li>
           <li><a class="text-gray-400 hover:text-[#CCFF00] transition-colors" href="index.html#resenas">RESEÑAS</a></li>
           <li><a class="text-gray-400 hover:text-[#CCFF00] transition-colors" href="contacto.html">CONTACTO</a></li>
         </ul>
@@ -979,9 +1072,9 @@
 </footer>
 
   <!-- Mobile Drawer Menu Overlay -->
-  <div id="mobile-drawer" class="mobile-nav-drawer closed fixed inset-0 z-50 bg-[#050505] flex flex-col justify-between p-8 xl:hidden">
+  <div id="mobile-drawer" class="mobile-nav-drawer closed fixed inset-0 z-50 bg-[#050505] flex flex-col justify-between p-6 sm:p-8 xl:hidden">
     <div class="flex flex-col flex-1 overflow-hidden">
-      <div class="flex items-center justify-between border-b border-white/10 pb-6">
+      <div class="flex items-center justify-between border-b border-white/10 pb-5">
         <div class="flex items-center gap-3">
           <img width="804" height="315" alt="FIT & PLUS Logo" class="h-8 w-auto filter drop-shadow-[0_0_10px_rgba(229,9,20,0.5)]" src="assets/images/logofit.webp">
         </div>
@@ -990,11 +1083,11 @@
         </button>
       </div>
 
-      <nav class="mobile-nav-links flex flex-col gap-4 py-6 overflow-y-auto">
-        <a class="font-headline-lg text-xl uppercase tracking-wider text-on-surface hover:text-primary-container transition-colors" href="index.html#inicio">01. INICIO</a>
-        <a class="font-headline-lg text-xl uppercase tracking-wider text-secondary hover:text-[#CCFF00] transition-colors" href="index.html#cronograma">02. PROGRAMA SEMANAL</a>
+      <nav class="mobile-nav-links flex flex-col gap-3.5 py-5 overflow-y-auto">
+        <a class="font-headline-lg text-xl uppercase tracking-wider text-on-surface hover:text-primary-container transition-colors" href="#inicio">01. INICIO</a>
+        <a class="font-headline-lg text-xl uppercase tracking-wider text-secondary hover:text-[#CCFF00] transition-colors" href="#cronograma">02. PROGRAMA SEMANAL</a>
         
-        <div class="flex flex-col gap-2 pt-2 border-t border-white/10">
+        <div class="flex flex-col gap-1.5 pt-2 border-t border-white/10">
           <span class="font-technical-mono text-xs uppercase text-[#CCFF00] tracking-widest font-bold">03. ENTRENAMIENTOS</span>
           <a class="text-base uppercase text-gray-300 hover:text-white pl-3 transition-colors" href="hibridfit.html">• Hibridfit</a>
           <a class="text-base uppercase text-gray-300 hover:text-white pl-3 transition-colors" href="fuerza-fit.html">• Fuerza Fit</a>
@@ -1002,15 +1095,30 @@
           <a class="text-base uppercase text-gray-300 hover:text-white pl-3 transition-colors" href="warrior-challenge.html">• Warrior Challenge</a>
         </div>
 
-        <a class="font-headline-lg text-xl uppercase tracking-wider text-secondary hover:text-primary-container transition-colors pt-2 border-t border-white/10" href="index.html#tarifas">04. TARIFAS</a>
-        <a class="font-headline-lg text-xl uppercase tracking-wider text-secondary hover:text-primary-container transition-colors" href="index.html#resenas">05. RESEÑAS</a>
-        <a class="font-headline-lg text-xl uppercase tracking-wider text-secondary hover:text-primary-container transition-colors" href="contacto.html">06. CONTACTO</a>
+        <a class="font-headline-lg text-xl uppercase tracking-wider text-secondary hover:text-primary-container transition-colors pt-2 border-t border-white/10" href="#tarifas">04. TARIFAS</a>
+        <a class="font-headline-lg text-xl uppercase tracking-wider text-[#CCFF00] hover:text-white transition-colors" href="#app-oficial">05. APP OFICIAL</a>
+        <a class="font-headline-lg text-xl uppercase tracking-wider text-secondary hover:text-primary-container transition-colors" href="#resenas">06. RESEÑAS</a>
+        <a class="font-headline-lg text-xl uppercase tracking-wider text-secondary hover:text-primary-container transition-colors" href="contacto.html">07. CONTACTO</a>
       </nav>
     </div>
 
-    <!-- Red Instagram Button in Mobile Menu -->
-    <div class="pt-4 border-t border-white/10 mt-auto">
-      <a href="https://www.instagram.com/norbert_fitnessandplus/" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-3 bg-[#E50914] hover:bg-[#FF1820] text-white font-label-caps uppercase text-base font-bold py-3.5 px-6 shadow-[0_0_25px_rgba(229,9,20,0.55)] transition-all group">
+    <!-- App Download Badges & Red Instagram Button in Mobile Menu -->
+    <div class="pt-4 border-t border-white/10 mt-auto space-y-3">
+      <div class="bg-[#111418] p-3.5 border border-white/15 space-y-2.5">
+        <p class="font-technical-mono text-xs uppercase tracking-widest text-[#CCFF00] font-bold text-center m-0">
+          DESCARGA LA APP Y RESERVA
+        </p>
+        <div class="flex items-center justify-center gap-2.5">
+          <a href="https://apps.apple.com/es/app/id6830813797" target="_blank" rel="noopener noreferrer" aria-label="Descargar en el App Store" class="transition-transform active:scale-95">
+            <img src="assets/images/badge-appstore.svg" alt="Descárgalo en el App Store" width="135" height="45" class="h-10 sm:h-11 w-auto block">
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=es.fitandplus.app" target="_blank" rel="noopener noreferrer" aria-label="Disponible en Google Play" class="transition-transform active:scale-95">
+            <img src="assets/images/badge-googleplay.webp" alt="Disponible en Google Play" width="152" height="45" class="h-10 sm:h-11 w-auto block">
+          </a>
+        </div>
+      </div>
+
+      <a href="https://www.instagram.com/norbert_fitnessandplus/" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-3 bg-[#E50914] hover:bg-[#FF1820] text-white font-label-caps uppercase text-base font-bold py-3 px-6 shadow-[0_0_25px_rgba(229,9,20,0.55)] transition-all group">
         <svg class="w-6 h-6 fill-current text-white transition-transform group-hover:scale-110" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
         </svg>
